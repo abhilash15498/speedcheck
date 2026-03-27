@@ -6,11 +6,6 @@ This tool measures both **download** and **upload** speeds with a smooth animate
 
 ---
 
-## 📸 Preview
-(Add a screenshot here after running your app)
-
----
-
 ## ✨ Features
 - 🟢 Real-time speed test (Download + Upload)  
 - ⚡ Clean Neon UI (Black + Green Theme)  
